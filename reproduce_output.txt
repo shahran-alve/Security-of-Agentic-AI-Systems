@@ -1,0 +1,104 @@
+Studies: 251
+
+Primary contribution
+  benchmark                                     50
+  attack                                        83
+  survey_or_position                            10
+  measurement                                   24
+  defense                                       84
+
+Primary setting
+  tool_assistant                                77
+  computer_use_mobile                           14
+  multi_agent                                   29
+  rag_memory                                    43
+  web                                           18
+  coding                                        17
+  model_level                                   37
+  embodied                                      16
+Studies with a secondary setting: 93
+
+Threat origin (multi-label)
+  content_author                                142
+  user                                          79
+  supplier                                      40
+  peer_agent                                    23
+  endogenous                                    51
+  none                                          3
+  unclear                                       1
+
+Attacker access
+  black_box                                     137
+  white_box                                     37
+  not_applicable                                49
+  gray_box                                      24
+  mixed                                         4
+  white_box incl. mixed                         41
+
+Execution (excluding standalone-model studies)
+  simulated                                     117
+  both                                          30
+  not_applicable                                22
+  real                                          45
+  of the not_applicable rows, survey/position or no experiments: 10 | pipeline without agent loop: 12
+
+Defense studies
+  n                                             84
+  defense-aware attacker                        29
+  report utility                                63
+  report overhead                               59
+  false positives applicable                    54
+  report false positives                        35
+  formal or certified                           8
+
+Protection type (defense studies)
+  empirical_robustness                          29
+  detection                                     29
+  policy_enforcement                            18
+  certified                                     1
+  formal_guarantee                              7
+
+Attack studies
+  n                                             83
+  tested against any defense                    69
+  shaped around a defense                       27
+
+Embodied: primary 16 | primary or secondary 21 | physical hardware 4
+Real incidents, CVEs or deployed products: 27
+
+Publication type
+  Conference                                    216
+  Journal                                       11
+  Practitioner guide                            2
+  Workshop                                      4
+  Preprint                                      18
+
+Year
+  2024                                          29
+  2025                                          99
+  2026                                          120
+  2023                                          3
+
+Peer-reviewed venue (Conference, Journal, Workshop): 231
+Preprint or practitioner guide: 20
+
+Venue group (Section II-C)
+  ACL, EMNLP, NAACL (with Findings)             41
+  ICLR, NeurIPS, ICML                           93
+  other venues                                  41
+  IEEE S&P, USENIX Security, NDSS, ACM CCS      56
+  preprint or practitioner guide                20
+
+Table 9: 123 unique studies, 41 with a defense-aware attacker
+  by primary contribution: {'survey_or_position': 2, 'measurement': 11, 'benchmark': 15, 'attack': 11, 'defense': 84}
+  study-principle entries: 177, defense-aware: 60
+  setting                      P1       P2       P3       P4       P5       P6       P7
+  tool_assistant             3(2)    18(8)    13(5)    17(3)    14(3)        -     6(1)
+  rag_memory                    -    11(5)        -     1(0)     1(0)     4(1)     5(3)
+  web                        1(0)     2(1)     2(0)     2(0)        -        -        -
+  computer_use_mobile        3(0)        -     1(1)     3(1)        -        -     2(1)
+  coding                        -     1(0)        -     1(0)        -        -     5(3)
+  multi_agent                1(0)     8(4)     2(1)     3(0)     2(0)        -     5(3)
+  embodied                   1(0)     2(0)     1(0)     2(0)        -        -     1(0)
+  model_level               16(6)    16(7)        -        -        -        -     1(1)
+  All                       25(8)   58(25)    19(7)    29(4)    17(3)     4(1)   25(12)

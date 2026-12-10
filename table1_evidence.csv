@@ -1,0 +1,41 @@
+survey,criterion,rating,where_supported
+Kim et al. (SoK),Deployment settings,absent,"Organized by seven design dimensions (section ""Agent Design Dimensions""), not by deployment setting"
+Kim et al. (SoK),Attacker capabilities,partial,"Section ""Threat Model and Attack Vectors"" names attack entry points; no access or knowledge taxonomy"
+Kim et al. (SoK),Kinds of guarantee,partial,"Section ""Defense Landscape of Agentic AI Systems"" separates runtime protection, secure-by-design and hardening; no formal/empirical/certified distinction"
+Kim et al. (SoK),Adaptive attacks,partial,Defense map notes that model-based guardrails fall to adaptive attacks (Defense Landscape section)
+Kim et al. (SoK),Utility and cost,partial,"Qualitative remarks on false negatives, runtime overhead of taint tracking (Defense Landscape section)"
+Kim et al. (SoK),Comparability of results,partial,Notes that privilege separation is mostly tried on simplified tasks; no analysis of benchmark comparability
+Kim et al. (SoK),Corpus statistics,partial,"Overview section: 128 papers, 51 attack and 60 defense methods; no further coding"
+Kim et al. (SoK),Practitioner guidance,partial,"Section ""Defense Design Principles"""
+Chhabra et al.,Deployment settings,partial,"Organized by threat type (Sec. 3); domains appear in Sec. 3.4, Table 2 (Sec. 5.1-5.2) and Sec. 6.5"
+Chhabra et al.,Attacker capabilities,partial,Attacker roles in Sec. 3.1.1 and defense-aware attackers in Sec. 6.4; no formal capability model
+Chhabra et al.,Kinds of guarantee,partial,Mostly empirical; formal guarantees mentioned for one sandboxing approach (Sec. 4.3)
+Chhabra et al.,Adaptive attacks,full,"Sec. 6.4 ""Safety Against Adaptive Attacks""; also Sec. 3.1.1 and 4.1.3"
+Chhabra et al.,Utility and cost,partial,"Sec. 4.1.1, 4.1.4, 4.3 and 5.3 mention capability loss, resource cost and overhead; no dedicated analysis"
+Chhabra et al.,Comparability of results,full,Sec. 5.3 subsection on reproducibility and comparability; Sec. 3.4.3
+Chhabra et al.,Corpus statistics,absent,No counts or inclusion criteria for the reviewed literature
+Chhabra et al.,Practitioner guidance,partial,Sec. 4.5 points to standards; Table 1 secure-by-design controls; no checklist
+Su et al.,Deployment settings,absent,Organized by autonomy level (Sec. 2) and capability (Sec. 3.3); settings only as examples
+Su et al.,Attacker capabilities,absent,"Attack types listed (Sec. 3.1, Table 2); no access or knowledge model"
+Su et al.,Kinds of guarantee,partial,CMDP formalism (Sec. 3.3) and conceptual convergence claim (Sec. 4.3); Sec. 4.2.3 notes constraints are approximated
+Su et al.,Adaptive attacks,absent,Only a remark that payloads bypass surface filters (Sec. 4.2.1)
+Su et al.,Utility and cost,partial,"Qualitative autonomy-robustness trade-off (Sec. 4.2.6, 5)"
+Su et al.,Comparability of results,partial,"Missing standardized protocols listed as a gap (Sec. 5.1, Table 5); no analysis"
+Su et al.,Corpus statistics,absent,No paper counts or search method
+Su et al.,Practitioner guidance,partial,Design principles in Sec. 3.2 and 4.2 (layered defense stack L0-L4)
+Deng et al.,Deployment settings,partial,Intra-execution threats (Sec. 3.1-3.3) and interaction threats Agent2Environment / Agent2Agent (Sec. 4.1-4.2)
+Deng et al.,Attacker capabilities,partial,Table 1 lists threat model per paper; no capability taxonomy
+Deng et al.,Kinds of guarantee,absent,Defenses described by reported efficacy only
+Deng et al.,Adaptive attacks,absent,Not discussed
+Deng et al.,Utility and cost,partial,Occasional remarks on defense cost
+Deng et al.,Comparability of results,absent,Not discussed
+Deng et al.,Corpus statistics,partial,"Table 1 summarizes about 70 papers by risk source, threat model, and target"
+Deng et al.,Practitioner guidance,absent,Future directions (Sec. 5) are research-oriented
+Tang et al.,Deployment settings,absent,"Organized by attack target (data, model, multi-agent system; Sec. 4.1) and by protected module (Sec. 5.1); no treatment by deployment setting"
+Tang et al.,Attacker capabilities,partial,Reviews of individual attacks note white-box or black-box access (Sec. 4.2) and rate attack cost (Sec. 3.1.2); no taxonomy of attacker capability
+Tang et al.,Kinds of guarantee,absent,"Defenses are rated on effectiveness, generality, utility, explainability and cost (Sec. 3.2); no distinction between empirical, formal and certified protection"
+Tang et al.,Adaptive attacks,partial,"Attack criteria include robustness against defenses (Sec. 3.1.4) and adaptability (Sec. 3.1.6), and adaptive mechanisms are an open issue (Sec. 7.2.2); defenses are not assessed against attackers who know them"
+Tang et al.,Utility and cost,full,"Utility (Sec. 3.2.3) and cost (Sec. 3.2.5) are criteria applied to every reviewed defense (Sec. 5.2, Table 3)"
+Tang et al.,Comparability of results,partial,"Sec. 4.3 notes that the validity and comparability of attack success rates differ across attack types, scenarios and baselines; figures are taken from the original studies"
+Tang et al.,Corpus statistics,partial,"States the databases searched, the 2023-2025 window and the 22 attack studies selected (Sec. 4), and shares of defenses by module and criterion (Sec. 5.3); no counts by setting or evaluation practice"
+Tang et al.,Practitioner guidance,absent,Open issues and future directions (Sec. 7) are research-oriented

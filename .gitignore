@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Python-generated files and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Temporary Excel files
+~$*.xlsx
